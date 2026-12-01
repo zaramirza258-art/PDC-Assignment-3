@@ -7,7 +7,6 @@ public class ScatterGather {
             13,14,15,16
         };
         int result[] = new int[16];
-
         for(int i=0; i<data.length; i++) {
             result[i] = data[i] * 2;
         }
