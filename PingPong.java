@@ -6,7 +6,6 @@ public class PingPong {
             counter++;
             System.out.println("Process 1 sends back: " + counter);
         }
-
         System.out.println("Communication Finished");
     }
 }
